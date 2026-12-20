@@ -93,158 +93,158 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-fsx-associate-file-system-aliases-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-associate-file-system-aliases-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-backup-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-fsx-cancel-data-repository-task-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-cancel-data-repository-task-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-copy-backup-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-copy-snapshot-and-update-volume-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-copy-snapshot-and-update-volume-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-create-and-attach-s3-access-point-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-create-backup-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-create-backup-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-create-data-repository-association-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-create-data-repository-task-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-create-data-repository-task-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-create-file-cache-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-create-snapshot-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-create-storage-virtual-machine-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-create-volume-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-delete-backup-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-delete-backup-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-delete-data-repository-association-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-delete-data-repository-association-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-delete-file-cache-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-delete-file-cache-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-delete-snapshot-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-delete-snapshot-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-delete-storage-virtual-machine-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-delete-storage-virtual-machine-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-delete-volume-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-backups-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-backups-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-data-repository-associations-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-data-repository-associations-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-data-repository-tasks-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-data-repository-tasks-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-file-caches-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-file-caches-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-file-system-aliases-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-file-system-aliases-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-s3-access-point-attachments-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-snapshots-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-snapshots-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-storage-virtual-machines-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-storage-virtual-machines-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-describe-volumes-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-disassociate-file-system-aliases-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-disassociate-file-system-aliases-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-file-system-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-fsx-list-tags-for-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-restore-volume-from-snapshot-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-restore-volume-from-snapshot-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -258,20 +258,20 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-fsx-update-data-repository-association-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-update-file-cache-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-update-snapshot-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-update-storage-virtual-machine-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-fsx-update-volume-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-structure/amazon-fsx-backup-structure.json:
     method: unknown
     evidence: no authorship recorded
@@ -291,6 +291,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -359,6 +362,9 @@ artifacts:
   kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-fsx-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -404,6 +410,36 @@ artifacts:
   openapi/amazon-fsx-volume-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/amazon-fsx-backup-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-fsx-data-repository-association-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-fsx-data-repository-task-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-fsx-file-cache-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-fsx-file-system-aliase-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-fsx-filesystems-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-fsx-operations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-fsx-snapshot-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-fsx-storage-virtual-machine-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-fsx-volume-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/amazon-fsx-packages.yml:
     method: unknown
     evidence: no authorship recorded
